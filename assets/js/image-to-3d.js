@@ -15,7 +15,7 @@ document.addEventListener('DOMContentLoaded', function() {
   let uploadedImages = [];
   
   // مفتاح API لـ Replicate
-  const REPLICATE_API_TOKEN = 'r8_a4fkrTHS3gDeEW1j5Ea6gSc6o4I3Ssx33Rdc2'; // ضع هنا مفتاح API الخاص بك
+  const REPLICATE_API_TOKEN = process.env.REPLICATE_API_TOKEN || '';
   
   // تهيئة أحداث رفع الملفات
   function initializeUploadEvents() {
